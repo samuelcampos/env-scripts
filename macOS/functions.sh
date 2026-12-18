@@ -100,7 +100,6 @@ function installApplications () {
   installCaskApp "miro"
 
   installBrewApp sshpass
-  installBrewApp awscli
   installBrewApp derailed/k9s/k9s
 
   # Apple App Store apps
