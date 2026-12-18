@@ -46,7 +46,7 @@ function installCaskApp () {
 
 function installJDKEnv () {
   if yesNoQuestion "Install JDK environment?"; then
-    brew install --cask "temurin@21"
+    brew install --cask "temurin@25"
     
   fi
 }
@@ -83,13 +83,10 @@ function installApplications () {
   installJDKEnv
   installNodeJSEnv
 
-  installCaskApp "visualvm"
   installCaskApp "google-chrome"
   installCaskApp "visual-studio-code"
-  installCaskApp "intellij-idea-ce"
   installCaskApp "intellij-idea"
   installCaskApp "firefox"
-  installCaskApp "meocloud"
   installCaskApp "dropbox"
   installCaskApp "onedrive"
   installCaskApp "libreoffice"
